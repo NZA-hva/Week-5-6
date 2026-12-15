@@ -1,0 +1,41 @@
+header {
+    background-color: cornsilk;
+    padding: 1em;
+}
+
+nav ul {
+    display: flex;
+    justify-content: space-around;
+    list-style: none;
+}
+
+
+
+.home {
+    background-color: lightblue;
+}
+
+
+.Informerend {
+    background-color: rgb(2, 28, 37)
+}
+
+.activerend {
+    background-color: rgb(63, 102, 115);
+}
+
+.tekstvlak {
+    background-color: cornsilk;
+    width: 65%;
+    margin: 3em auto;
+    padding: 2em;
+    line-height: 1.6;
+}
+
+.tekstvlak h1 {
+    text-align: center;
+}
+
+.tekstvlak h2 {
+    margin-top: 1.5em;
+}
